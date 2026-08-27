@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WORLDLINK - Choose Preferences</title>
+
+    <link rel="stylesheet" href="preferences.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            🌐 WORLD<span>LINK</span>
+        </div>
+
+        <div class="steps">
+
+            <div class="step done">
+                <span>✓</span>
+                <div>
+                    <b>Account</b>
+                    <small>Completed</small>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step done">
+                <span>✓</span>
+                <div>
+                    <b>Profile</b>
+                    <small>Completed</small>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step active">
+                <span>3</span>
+                <div>
+                    <b>Preferences</b>
+                    <small>You're here</small>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <span>4</span>
+                <div>
+                    <b>Start Matching</b>
+                    <small>Meet someone</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="sidebar-note">
+
+            🌍
+
+            <b>Meet the world</b>
+
+            <p>
+                Choose what you're interested in
+                and WORLDLINK will find better
+                matches for you.
+            </p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main">
+
+        <header>
+
+            <div>
+
+                <p class="eyebrow">
+                    STEP 3 OF 4
+                </p>
+
+                <h1>
+                    Who do you want to meet?
+                </h1>
+
+                <p class="subtitle">
+                    Customize your discovery experience.
+                </p>
+
+            </div>
+
+            <div class="progress">
+                75%
+            </div>
+
+        </header>
+
+
+        <!-- COUNTRY -->
+
+        <section class="card">
+
+            <h2>
+                🌍 Choose a country
+            </h2>
+
+            <p class="help">
+                Pick a country or meet someone
+                completely randomly.
+            </p>
+
+
+            <div class="country-search">
+
+                <input
+                    type="text"
+                    id="countrySearch"
+                    placeholder="🔎 Search country..."
+                >
+
+            </div>
+
+
+            <div
+                class="countries"
+                id="countries"
+            >
+
+                <button
+                    class="country selected"
+                    data-country="Worldwide"
+                >
+                    <span>🌎</span>
+
+                    <div>
+                        <b>Worldwide</b>
+                        <small>Meet anyone</small>
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="country"
+                    data-country="India"
+                >
+                    <span>🇮🇳</span>
+
+                    <div>
+                        <b>India</b>
+                        <small>Asia</small>
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="country"
+                    data-country="Japan"
+                >
+                    <span>🇯🇵</span>
+
+                    <div>
+                        <b>Japan</b>
+                        <small>Asia</small>
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="country"
+                    data-country="United States"
+                >
+                    <span>🇺🇸</span>
+
+                    <div>
+                        <b>United States</b>
+                        <small>North America</small>
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="country"
+                    data-country="Brazil"
+                >
+                    <span>🇧🇷</span>
+
+                    <div>
+                        <b>Brazil</b>
+                        <small>South America</small>
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="country"
+                    data-country="United Kingdom"
+                >
+                    <span>🇬🇧</span>
+
+                    <div>
+                        <b>United Kingdom</b>
+                        <small>Europe</small>
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="country"
+                    data-country="Spain"
+                >
+                    <span>🇪🇸</span>
+
+                    <div>
+                        <b>Spain</b>
+                        <small>Europe</small>
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="country"
+                    data-country="Canada"
+                >
+                    <span>🇨🇦</span>
+
+                    <div>
+                        <b>Canada</b>
+                        <small>North America</small>
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="country"
+                    data-country="Australia"
+                >
+                    <span>🇦🇺</span>
+
+                    <div>
+                        <b>Australia</b>
+                        <small>Oceania</small>
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="country"
+                    data-country="Germany"
+                >
+                    <span>🇩🇪</span>
+
+                    <div>
+                        <b>Germany</b>
+                        <small>Europe</small>
+                    </div>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- LANGUAGE -->
+
+        <section class="card">
+
+            <h2>
+                🗣️ Conversation language
+            </h2>
+
+            <p class="help">
+                Choose the language you prefer to speak.
+            </p>
+
+
+            <div class="language-grid">
+
+                <button data-language="English">
+                    🇬🇧 English
+                </button>
+
+                <button data-language="Hindi">
+                    🇮🇳 Hindi
+                </button>
+
+                <button data-language="Spanish">
+                    🇪🇸 Spanish
+                </button>
+
+                <button data-language="Japanese">
+                    🇯🇵 Japanese
+                </button>
+
+                <button data-language="French">
+                    🇫🇷 French
+                </button>
+
+                <button data-language="German">
+                    🇩🇪 German
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHAT TYPE -->
+
+        <section class="card">
+
+            <h2>
+                💬 How do you want to connect?
+            </h2>
+
+            <div class="chat-options">
+
+                <button
+                    class="chat-option selected"
+                    data-chat="text"
+                >
+
+                    <span class="chat-icon">
+                        💬
+                    </span>
+
+                    <div>
+
+                        <b>Text Chat</b>
+
+                        <small>
+                            Start with messages
+                        </small>
+
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="chat-option"
+                    data-chat="video"
+                >
+
+                    <span class="chat-icon">
+                        🎥
+                    </span>
+
+                    <div>
+
+                        <b>Video Chat</b>
+
+                        <small>
+                            Talk face-to-face
+                        </small>
+
+                    </div>
+
+                </button>
+
+
+                <button
+                    class="chat-option"
+                    data-chat="both"
+                >
+
+                    <span class="chat-icon">
+                        🌐
+                    </span>
+
+                    <div>
+
+                        <b>Both</b>
+
+                        <small>
+                            Let WORLDLINK decide
+                        </small>
+
+                    </div>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERESTS -->
+
+        <section class="card">
+
+            <h2>
+                ❤️ Match by interests
+            </h2>
+
+            <p class="help">
+                Select interests you'd like your matches
+                to have.
+            </p>
+
+            <div class="interests">
+
+                <button data-interest="Football">
+                    ⚽ Football
+                </button>
+
+                <button data-interest="Gaming">
+                    🎮 Gaming
+                </button>
+
+                <button data-interest="Coding">
+                    💻 Coding
+                </button>
+
+                <button data-interest="Anime">
+                    🎬 Anime
+                </button>
+
+                <button data-interest="Music">
+                    🎵 Music
+                </button>
+
+                <button data-interest="Cars">
+                    🚗 Cars
+                </button>
+
+                <button data-interest="Travel">
+                    ✈️ Travel
+                </button>
+
+                <button data-interest="Photography">
+                    📸 Photography
+                </button>
+
+                <button data-interest="Sports">
+                    🏀 Sports
+                </button>
+
+                <button data-interest="Movies">
+                    🎥 Movies
+                </button>
+
+                <button data-interest="Books">
+                    📚 Books
+                </button>
+
+                <button data-interest="Art">
+                    🎨 Art
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRANSLATION -->
+
+        <section class="translation-card">
+
+            <div class="translation-icon">
+                🌐
+            </div>
+
+            <div>
+
+                <b>
+                    Automatic translation
+                </b>
+
+                <p>
+                    WORLDLINK can automatically translate
+                    messages and captions during conversations.
+                </p>
+
+            </div>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="translation"
+                    checked
+                >
+
+                <span></span>
+
+            </label>
+
+        </section>
+
+
+        <!-- SUMMARY -->
+
+        <section class="summary">
+
+            <h3>
+                Your discovery settings
+            </h3>
+
+            <div class="summary-grid">
+
+                <div>
+                    <small>Country</small>
+                    <b id="selectedCountry">
+                        Worldwide
+                    </b>
+                </div>
+
+                <div>
+                    <small>Language</small>
+                    <b id="selectedLanguage">
+                        English
+                    </b>
+                </div>
+
+                <div>
+                    <small>Chat</small>
+                    <b id="selectedChat">
+                        Text Chat
+                    </b>
+                </div>
+
+                <div>
+                    <small>Translation</small>
+                    <b id="translationStatus">
+                        Enabled
+                    </b>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BUTTONS -->
+
+        <div class="buttons">
+
+            <button
+                class="back"
+                onclick="goBack()"
+            >
+                ← Back
+            </button>
+
+            <button
+                class="continue"
+                onclick="startMatching()"
+            >
+                Find Someone →
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<div id="message"></div>
+
+
+<script src="preferences.js"></script>
+
+</body>
+</html>

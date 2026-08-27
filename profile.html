@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WORLDLINK - Create Profile</title>
+
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            🌐 WORLD<span>LINK</span>
+        </div>
+
+        <div class="progress">
+
+            <div class="step active">
+                <span>1</span>
+                <div>
+                    <b>Account</b>
+                    <small>Completed</small>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step active">
+                <span>2</span>
+                <div>
+                    <b>Profile</b>
+                    <small>You're here</small>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <span>3</span>
+                <div>
+                    <b>Preferences</b>
+                    <small>Next</small>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <span>4</span>
+                <div>
+                    <b>Start Matching</b>
+                    <small>Meet someone</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="privacy">
+            🛡️
+
+            <b>Your privacy is important</b>
+
+            <p>
+                Your exact location will never
+                be displayed to other users.
+            </p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+        <header>
+
+            <div>
+                <p class="eyebrow">
+                    STEP 2 OF 4
+                </p>
+
+                <h1>
+                    Create your profile
+                </h1>
+
+                <p class="subtitle">
+                    Tell the world a little about yourself.
+                </p>
+            </div>
+
+            <div class="progress-number">
+                50%
+            </div>
+
+        </header>
+
+
+        <!-- PROFILE PHOTO -->
+
+        <section class="card">
+
+            <h2>Profile photo</h2>
+
+            <p class="help">
+                A clear photo helps people recognize you.
+            </p>
+
+            <div class="photo-section">
+
+                <div
+                    class="photo"
+                    id="photoPreview"
+                >
+                    <span id="photoText">
+                        👤
+                    </span>
+                </div>
+
+                <div>
+
+                    <input
+                        type="file"
+                        id="photoInput"
+                        accept="image/*"
+                        hidden
+                    >
+
+                    <button
+                        class="upload"
+                        onclick="document.getElementById('photoInput').click()"
+                    >
+                        📷 Upload Photo
+                    </button>
+
+                    <p class="photo-note">
+                        JPG or PNG · Max 5 MB
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BASIC INFORMATION -->
+
+        <section class="card">
+
+            <h2>Basic information</h2>
+
+            <div class="grid">
+
+                <div>
+
+                    <label>
+                        Display Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="How should people call you?"
+                    >
+
+                </div>
+
+
+                <div>
+
+                    <label>
+                        Country
+                    </label>
+
+                    <select id="country">
+
+                        <option value="">
+                            Select your country
+                        </option>
+
+                        <option>
+                            🇮🇳 India
+                        </option>
+
+                        <option>
+                            🇯🇵 Japan
+                        </option>
+
+                        <option>
+                            🇺🇸 United States
+                        </option>
+
+                        <option>
+                            🇧🇷 Brazil
+                        </option>
+
+                        <option>
+                            🇬🇧 United Kingdom
+                        </option>
+
+                        <option>
+                            🇪🇸 Spain
+                        </option>
+
+                        <option>
+                            🇨🇦 Canada
+                        </option>
+
+                        <option>
+                            🇦🇺 Australia
+                        </option>
+
+                        <option>
+                            🌍 Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <label>
+                About you
+            </label>
+
+            <textarea
+                id="bio"
+                maxlength="200"
+                placeholder="Tell people something interesting about yourself..."
+            ></textarea>
+
+            <div class="counter">
+                <span id="counter">0</span>/200
+            </div>
+
+        </section>
+
+
+        <!-- LANGUAGES -->
+
+        <section class="card">
+
+            <h2>Languages</h2>
+
+            <p class="help">
+                Select the languages you can communicate in.
+            </p>
+
+            <div class="chips">
+
+                <button type="button">
+                    🇬🇧 English
+                </button>
+
+                <button type="button">
+                    🇮🇳 Hindi
+                </button>
+
+                <button type="button">
+                    🇪🇸 Spanish
+                </button>
+
+                <button type="button">
+                    🇯🇵 Japanese
+                </button>
+
+                <button type="button">
+                    🇫🇷 French
+                </button>
+
+                <button type="button">
+                    🇩🇪 German
+                </button>
+
+                <button type="button">
+                    🇵🇹 Portuguese
+                </button>
+
+                <button type="button">
+                    ➕ Other
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERESTS -->
+
+        <section class="card">
+
+            <h2>
+                Your interests
+            </h2>
+
+            <p class="help">
+                Choose at least 3 things you enjoy.
+            </p>
+
+            <div class="interest-grid">
+
+                <button type="button">
+                    ⚽ Football
+                </button>
+
+                <button type="button">
+                    🎮 Gaming
+                </button>
+
+                <button type="button">
+                    💻 Coding
+                </button>
+
+                <button type="button">
+                    🎵 Music
+                </button>
+
+                <button type="button">
+                    🎬 Anime
+                </button>
+
+                <button type="button">
+                    🚗 Cars
+                </button>
+
+                <button type="button">
+                    📸 Photography
+                </button>
+
+                <button type="button">
+                    ✈️ Travel
+                </button>
+
+                <button type="button">
+                    📚 Books
+                </button>
+
+                <button type="button">
+                    🎨 Art
+                </button>
+
+                <button type="button">
+                    🏀 Sports
+                </button>
+
+                <button type="button">
+                    🍳 Cooking
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRIVACY -->
+
+        <section class="privacy-card">
+
+            <div class="privacy-icon">
+                🔐
+            </div>
+
+            <div>
+
+                <b>
+                    Privacy by default
+                </b>
+
+                <p>
+                    WORLDLINK shows your country,
+                    not your exact location.
+                    You can change your visibility
+                    settings later.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BUTTONS -->
+
+        <div class="buttons">
+
+            <button
+                class="back"
+                onclick="goBack()"
+            >
+                ← Back
+            </button>
+
+            <button
+                class="continue"
+                onclick="continueProfile()"
+            >
+                Continue →
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<div id="message"></div>
+
+
+<script src="profile.js"></script>
+
+</body>
+</html>

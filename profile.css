@@ -1,0 +1,774 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: #030611;
+
+    color: white;
+}
+
+
+/* =========================
+   APP
+========================= */
+
+.app {
+
+    min-height: 100vh;
+
+    display: flex;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+
+    width: 280px;
+
+    background: #070b16;
+
+    border-right:
+        1px solid #1d293d;
+
+    padding: 35px 25px;
+
+    position: fixed;
+
+    height: 100vh;
+}
+
+
+.logo {
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 60px;
+}
+
+
+.logo span {
+
+    color: #36d9ff;
+}
+
+
+/* =========================
+   PROGRESS
+========================= */
+
+.progress {
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.step {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    color: #69758b;
+}
+
+
+.step span {
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 50%;
+
+    display: grid;
+
+    place-items: center;
+
+    background: #111827;
+
+    border:
+        1px solid #29354a;
+
+    font-weight: bold;
+}
+
+
+.step.active {
+
+    color: white;
+}
+
+
+.step.active span {
+
+    background: #36d9ff;
+
+    color: #031018;
+
+    border-color: #36d9ff;
+}
+
+
+.step b {
+
+    display: block;
+
+    font-size: 14px;
+}
+
+
+.step small {
+
+    color: #68748a;
+
+    display: block;
+
+    margin-top: 4px;
+}
+
+
+.line {
+
+    height: 40px;
+
+    width: 1px;
+
+    background: #263249;
+
+    margin-left: 19px;
+}
+
+
+/* PRIVACY */
+
+.privacy {
+
+    position: absolute;
+
+    bottom: 30px;
+
+    left: 25px;
+
+    right: 25px;
+
+    padding: 18px;
+
+    border:
+        1px solid #243149;
+
+    background: #0b1220;
+
+    border-radius: 12px;
+
+    color: #36d9ff;
+}
+
+
+.privacy b {
+
+    display: block;
+
+    margin: 8px 0;
+
+    color: white;
+}
+
+
+.privacy p {
+
+    color: #727d92;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+.main {
+
+    margin-left: 280px;
+
+    width: calc(100% - 280px);
+
+    max-width: 1100px;
+
+    padding: 50px 7%;
+}
+
+
+/* HEADER */
+
+header {
+
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        flex-start;
+
+    margin-bottom: 30px;
+}
+
+
+.eyebrow {
+
+    color: #36d9ff;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+
+header h1 {
+
+    font-size: 42px;
+
+    margin-bottom: 8px;
+}
+
+
+.subtitle {
+
+    color: #7d879b;
+
+    line-height: 1.6;
+}
+
+
+.progress-number {
+
+    color: #36d9ff;
+
+    font-size: 20px;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+
+    background: #0a101c;
+
+    border:
+        1px solid #202d43;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    margin-bottom: 18px;
+}
+
+
+.card h2 {
+
+    font-size: 20px;
+
+    margin-bottom: 7px;
+}
+
+
+.help {
+
+    color: #737f94;
+
+    font-size: 13px;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   PHOTO
+========================= */
+
+.photo-section {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+.photo {
+
+    width: 110px;
+
+    height: 110px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #10293a,
+            #16102b
+        );
+
+    border:
+        2px dashed #36d9ff;
+
+    display: grid;
+
+    place-items: center;
+
+    overflow: hidden;
+
+    font-size: 40px;
+}
+
+
+.photo img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+.upload {
+
+    background: #101827;
+
+    color: white;
+
+    border:
+        1px solid #36d9ff;
+
+    padding: 11px 18px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+
+.photo-note {
+
+    color: #657187;
+
+    font-size: 11px;
+
+    margin-top: 8px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 15px;
+}
+
+
+label {
+
+    display: block;
+
+    color: #dce3ee;
+
+    font-size: 13px;
+
+    margin:
+        15px 0 8px;
+}
+
+
+input,
+select,
+textarea {
+
+    width: 100%;
+
+    padding: 13px;
+
+    background: #080e19;
+
+    border:
+        1px solid #26334a;
+
+    border-radius: 8px;
+
+    color: white;
+
+    outline: none;
+}
+
+
+input:focus,
+select:focus,
+textarea:focus {
+
+    border-color: #36d9ff;
+
+    box-shadow:
+        0 0 0 2px #36d9ff12;
+}
+
+
+textarea {
+
+    height: 110px;
+
+    resize: vertical;
+}
+
+
+.counter {
+
+    text-align: right;
+
+    color: #59657a;
+
+    font-size: 11px;
+
+    margin-top: 5px;
+}
+
+
+/* =========================
+   CHIPS
+========================= */
+
+.chips {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+
+.chips button,
+.interest-grid button {
+
+    background: #080e19;
+
+    color: #8994a8;
+
+    border:
+        1px solid #26334a;
+
+    padding: 10px 14px;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+
+.chips button:hover,
+.interest-grid button:hover {
+
+    border-color: #36d9ff;
+
+    color: white;
+}
+
+
+.chips button.selected,
+.interest-grid button.selected {
+
+    background: #0b2936;
+
+    color: white;
+
+    border-color: #36d9ff;
+
+    box-shadow:
+        0 0 12px #36d9ff18;
+}
+
+
+/* =========================
+   INTERESTS
+========================= */
+
+.interest-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 9px;
+}
+
+
+.interest-grid button {
+
+    border-radius: 9px;
+
+    padding: 12px 8px;
+}
+
+
+/* =========================
+   PRIVACY CARD
+========================= */
+
+.privacy-card {
+
+    display: flex;
+
+    gap: 15px;
+
+    align-items: flex-start;
+
+    background:
+        linear-gradient(
+            90deg,
+            #0b1e2a,
+            #0b101c
+        );
+
+    border:
+        1px solid #20536a;
+
+    border-radius: 12px;
+
+    padding: 20px;
+
+    margin-top: 20px;
+}
+
+
+.privacy-icon {
+
+    font-size: 28px;
+}
+
+
+.privacy-card b {
+
+    color: #36d9ff;
+}
+
+
+.privacy-card p {
+
+    color: #7d899d;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    margin-top: 5px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons {
+
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    margin-top: 25px;
+
+    padding-bottom: 40px;
+}
+
+
+.back {
+
+    background: transparent;
+
+    color: #9ca6b9;
+
+    border:
+        1px solid #29354a;
+
+    padding: 13px 25px;
+
+    border-radius: 9px;
+
+    cursor: pointer;
+}
+
+
+.continue {
+
+    background:
+        linear-gradient(
+            90deg,
+            #18c9ff,
+            #9e2aff
+        );
+
+    color: white;
+
+    border: none;
+
+    padding: 13px 30px;
+
+    border-radius: 9px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+.continue:hover {
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 10px 30px #36d9ff25;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+#message {
+
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    background: #111a2a;
+
+    border:
+        1px solid #36d9ff;
+
+    padding: 14px 18px;
+
+    border-radius: 9px;
+
+    opacity: 0;
+
+    transform:
+        translateY(15px);
+
+    transition: .25s;
+}
+
+
+#message.show {
+
+    opacity: 1;
+
+    transform:
+        translateY(0);
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:850px) {
+
+    .sidebar {
+
+        display: none;
+    }
+
+    .main {
+
+        margin-left: 0;
+
+        width: 100%;
+
+        padding:
+            30px 20px;
+    }
+
+    .grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .interest-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media(max-width:500px) {
+
+    header h1 {
+
+        font-size: 32px;
+    }
+
+    .card {
+
+        padding: 18px;
+    }
+
+    .photo-section {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .interest-grid {
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
